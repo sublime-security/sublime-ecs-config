@@ -1,6 +1,6 @@
 [
     {
       "name": "mantis",
-      "imageUri": "sublimesec/mantis:1.90.293-rc.0"
+      "imageUri": "sublimesec/mantis:1.90.294-rc.0"
     }
   ]
