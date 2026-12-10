@@ -1,6 +1,6 @@
 [
     {
         "name": "inline-monitor",
-        "imageUri": "sublimesec/nugget:1.90.336-rc.6"
+        "imageUri": "sublimesec/nugget:1.90.337-rc.0"
     }
 ]
